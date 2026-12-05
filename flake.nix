@@ -58,7 +58,6 @@
                 entry = "${lib.getExe pkgs.betterleaks} dir --redact --no-banner --verbose";
                 types = [ "text" ];
               };
-              convco.enable = true;
               deadnix.enable = true;
               keep-sorted.enable = true;
               nil = {
