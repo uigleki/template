@@ -1,5 +1,12 @@
 # AGENTS.md
 
+TODO: what this repository is, in one sentence.
+
+## Git
+
+- Make atomic commits as you go, without asking.
+- After the whole task is committed, run `/code-review medium` once (never for docs or tests) and fix the real problems.
+
 ## Conventions
 
 - Write comments, documentation, and commit messages in English.
