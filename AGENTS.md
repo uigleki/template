@@ -2,6 +2,10 @@
 
 TODO: what this repository is, in one sentence.
 
+## Commands
+
+TODO: the exact test, typecheck, and lint commands, and how to run a single test file.
+
 ## Git
 
 - Make atomic commits as you go, without asking.
