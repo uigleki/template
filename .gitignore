@@ -1,2 +1,2 @@
-# for statix, which skips git's global excludes
+# For statix, which skips git's global excludes
 .direnv/
