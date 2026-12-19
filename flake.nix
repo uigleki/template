@@ -82,6 +82,10 @@
                 enable = true;
                 settings.lint-only = false;
               };
+              zizmor = {
+                enable = true;
+                args = [ "--persona=pedantic" ];
+              };
               # keep-sorted end
             };
 
